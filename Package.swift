@@ -2,8 +2,8 @@
 
 import PackageDescription
 
-let version = "5.0.0"
-let checksum = "9c8e3e930afe1371153474d6fba9676e2ab6eb8b816d926f2afc27706d7fd620"
+let version = "5.1.0-rc.5"
+let checksum = "b86c1a880593b97904ad91a2a7520c047e36fca76a050ee99bc6f3bb0c73f93b"
 
 // ZoomVideoSDK xcframework + its transitive dyld dependencies.
 // PagerKit.xcframework directly links against `ZoomVideoSDK`, `CptShare`,
@@ -51,7 +51,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "PagerKitBinary",
-            url: "https://pagerinc.jfrog.io/pagerinc/swift-release/PagerKit/PagerKit-\(version).xcframework.zip",
+            url: "https://pagerinc.jfrog.io/pagerinc/swift-release-local/PagerKit/PagerKit-\(version).xcframework.zip",
             checksum: checksum
         ),
         .binaryTarget(
